@@ -1,0 +1,4 @@
+- /home/etc/owner - определяет имя пользователя владельца
+- скрипт запуска системы
+  - запустить /home/data/tools/mount_links.sh
+  - запустить syncthing
