@@ -5,22 +5,23 @@
 
 ## скрипт запуска системы
 
+- установить имя хоста (хак для Afanasy)
 - запустить /home/data/tools/mount_links.sh
 - запустить syncthing
 - запустить /home/etc/rc.local
 
 ## Прочие кустомизации
 
-- ( ) /etc/rsyncd.rescue
+- ( ) /etc/rsyncd.conf.rescue - файл-шаблон для клонирования системы с текущего устройства
 
 ## Пользователи
 
 - konstantin - 1111
-- morevna - 
-- anim
-- nikolai
-- nastya
-- 
+- morevna - 2222
+- nikolai - 1000
+- anim - 1001
+- nastya - 1002
+- vocal - 1003
 
 ## Набор программ
 
