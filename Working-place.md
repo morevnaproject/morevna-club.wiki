@@ -14,6 +14,7 @@
 
 - /etc/rsyncd.conf.rescue - файл-шаблон для клонирования системы с текущего устройства
 - /etc/rsyncd.pass.rescue - пароль к нему
+- 
 
 ## Пользователи
 
@@ -26,4 +27,13 @@
 
 ## Набор программ
 
-...
+```
+git-lfs
+homebank
+filelight || kdiskfree || baobab
+krdc
+obs-studio
+shutter
+smartmontools
+
+```
