@@ -30,6 +30,7 @@
 ```
 git-lfs
 homebank
+jekyll
 filelight || kdiskfree || baobab
 krdc
 obs-studio
