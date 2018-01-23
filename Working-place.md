@@ -28,6 +28,7 @@
 ## Набор программ
 
 ```
+bindfs
 docker
 git-lfs
 homebank
