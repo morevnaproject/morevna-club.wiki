@@ -10,7 +10,7 @@
 - запустить syncthing
 - запустить /home/etc/rc.local
 
-## Прочие кустомизации
+## Прочие настройки
 
 - /etc/rsyncd.conf.rescue - файл-шаблон для клонирования системы с текущего устройства
 - /etc/rsyncd.pass.rescue - пароль к нему
@@ -28,6 +28,7 @@
 ## Набор программ
 
 ```
+docker
 git-lfs
 homebank
 jekyll
