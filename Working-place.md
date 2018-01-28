@@ -28,15 +28,6 @@
 ## Набор программ
 
 ```
-bindfs
-docker
-git-lfs
-homebank
-jekyll
-filelight || kdiskfree || baobab
-krdc
-obs-studio
-shutter
-smartmontools
+bindfs docker git-lfs homebank jekyll kdiskfree krdc obs-studio shutter smartmontools syncthing
 
 ```
