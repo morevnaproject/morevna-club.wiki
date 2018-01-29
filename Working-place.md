@@ -28,7 +28,9 @@
 ## Набор программ
 
 ```
-apt-get install bindfs docker geany git-lfs homebank jekyll filelight krdc shutter smartmontools
+apt-get install bindfs docker geany homebank jekyll filelight krdc shutter smartmontools
+
+ git-lfs
 
 syncthing
 
