@@ -28,6 +28,12 @@
 ## Набор программ
 
 ```
-bindfs docker git-lfs homebank jekyll kdiskfree krdc obs-studio shutter smartmontools syncthing
+apt-get install bindfs docker geany git-lfs homebank jekyll filelight krdc shutter smartmontools
+
+syncthing
+
+obs-studio
+
+TurboVNC
 
 ```
