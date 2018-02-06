@@ -32,10 +32,14 @@ apt-get install bindfs docker geany homebank jekyll filelight krdc shutter smart
 
  git-lfs
 
-syncthing
+#syncthing
+curl -s https://syncthing.net/release-key.txt | sudo apt-key add -
+echo "deb https://apt.syncthing.net/ syncthing stable" | sudo tee /etc/apt/sources.list.d/syncthing.list
+sudo apt-get update
+sudo apt-get install syncthing
 
-obs-studio
+#obs-studio
 
-TurboVNC
+#TurboVNC
 
 ```
