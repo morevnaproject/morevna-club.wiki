@@ -22,6 +22,25 @@ useradd -m -k /etc/skel/ -s /bin/bash -u 1003 vocal
 passwd vocal
 ```
 
+## Набор программ
+
+```
+apt-get install bindfs docker geany homebank jekyll filelight krdc shutter smartmontools smplayer ufw
+
+ git-lfs
+
+#syncthing
+curl -s https://syncthing.net/release-key.txt | sudo apt-key add -
+echo "deb https://apt.syncthing.net/ syncthing stable" | sudo tee /etc/apt/sources.list.d/syncthing.list
+sudo apt-get update
+sudo apt-get install syncthing
+
+#obs-studio
+
+#TurboVNC
+
+```
+
 ## Файлы настроек
 
 - /home/etc/owner - определяет имя пользователя владельца
@@ -52,21 +71,3 @@ scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 
 
 
-## Набор программ
-
-```
-apt-get install bindfs docker geany homebank jekyll filelight krdc shutter smartmontools smplayer
-
- git-lfs
-
-#syncthing
-curl -s https://syncthing.net/release-key.txt | sudo apt-key add -
-echo "deb https://apt.syncthing.net/ syncthing stable" | sudo tee /etc/apt/sources.list.d/syncthing.list
-sudo apt-get update
-sudo apt-get install syncthing
-
-#obs-studio
-
-#TurboVNC
-
-```
