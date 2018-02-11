@@ -25,7 +25,17 @@ passwd vocal
 ## Файлы настроек
 
 - /home/etc/owner - определяет имя пользователя владельца
+- /home/etc/hostname - host name
 - /home/etc/rc.local - специфичные настройки
+
+```
+mkdir /home/etc
+chown root /home/etc
+chmod 700 /home/etc/
+echo "konstantin" > /home/etc/owner
+echo "adamant3" > /home/etc/hostname
+scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
+```
 
 ## Cкрипт запуска системы
 
