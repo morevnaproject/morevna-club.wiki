@@ -54,7 +54,7 @@ echo "adamant3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 ```
 
-- Установить имя пользователя и пароль Syncthing.
+- Установить имя пользователя и пароль Syncthing - http://127.0.0.1:8384/
 
 
 ## Cкрипт запуска системы
