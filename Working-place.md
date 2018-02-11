@@ -35,8 +35,6 @@ echo "deb https://apt.syncthing.net/ syncthing stable" | sudo tee /etc/apt/sourc
 sudo apt-get update
 sudo apt-get install syncthing
 
-#obs-studio
-
 #TurboVNC
 
 ```
@@ -55,6 +53,9 @@ echo "konstantin" > /home/etc/owner
 echo "adamant3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 ```
+
+- Установить имя пользователя и пароль Syncthing.
+
 
 ## Cкрипт запуска системы
 
