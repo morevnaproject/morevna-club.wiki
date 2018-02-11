@@ -1,3 +1,21 @@
+## Пользователи
+
+- konstantin - 1111
+- morevna - 2222
+- nikolai - 1000
+- anim - 1001
+- nastya - 1002
+- vocal - 1003
+
+```
+useradd -m -k /etc/skel/ -s /bin/bash -u 1111 konstantin
+useradd -m -k /etc/skel/ -s /bin/bash -u 2222 morevna
+useradd -m -k /etc/skel/ -s /bin/bash -u 1000 nikolai
+useradd -m -k /etc/skel/ -s /bin/bash -u 1001 anim
+useradd -m -k /etc/skel/ -s /bin/bash -u 1002 nastya
+useradd -m -k /etc/skel/ -s /bin/bash -u 1003 vocal
+```
+
 ## Файлы настроек
 
 - /home/etc/owner - определяет имя пользователя владельца
@@ -16,14 +34,7 @@
 - /etc/rsyncd.pass.rescue - пароль к нему
 - 
 
-## Пользователи
 
-- konstantin - 1111
-- morevna - 2222
-- nikolai - 1000
-- anim - 1001
-- nastya - 1002
-- vocal - 1003
 
 ## Набор программ
 
