@@ -58,6 +58,7 @@ chown `head -n 1 /home/etc/owner` /home/sync/tools
 ```
 
 - Установить имя пользователя и пароль Syncthing - http://127.0.0.1:8384/
+- Set default path - /home/data/sync
 - Синхронизировать tools в папку
 
 ## Cкрипт запуска системы
