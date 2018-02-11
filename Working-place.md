@@ -9,11 +9,17 @@
 
 ```
 useradd -m -k /etc/skel/ -s /bin/bash -u 1111 konstantin
+passwd konstantin
 useradd -m -k /etc/skel/ -s /bin/bash -u 2222 morevna
+passwd morevna
 useradd -m -k /etc/skel/ -s /bin/bash -u 1000 nikolai
+passwd nikolai
 useradd -m -k /etc/skel/ -s /bin/bash -u 1001 anim
+passwd anim
 useradd -m -k /etc/skel/ -s /bin/bash -u 1002 nastya
+passwd nastya
 useradd -m -k /etc/skel/ -s /bin/bash -u 1003 vocal
+passwd vocal
 ```
 
 ## Файлы настроек
