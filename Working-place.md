@@ -51,7 +51,7 @@ mkdir /home/etc
 chown root /home/etc
 chmod 700 /home/etc/
 echo "konstantin" > /home/etc/owner
-echo "adamant3" > /home/etc/hostname
+echo "studio-3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 mkdir -p /home/sync/tools
 chown `head -n 1 /home/etc/owner` /home/sync/tools
