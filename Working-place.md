@@ -53,13 +53,17 @@ chmod 700 /home/etc/
 echo "konstantin" > /home/etc/owner
 echo "studio-3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
-mkdir -p /home/data/sync/tools
+mkdir -p /home/data/sync/
 chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 ```
 
 - Установить имя пользователя и пароль Syncthing - http://127.0.0.1:8384/
 - Set default path - /home/data/sync
-- Синхронизировать tools в папку
+- Добавить master (и cloud?), поставить опцию автоматичски добавлять новые шары.
+
+```
+bash /home/data/sync/tools/mount_dirs.sh
+```
 
 ## Cкрипт запуска системы
 
