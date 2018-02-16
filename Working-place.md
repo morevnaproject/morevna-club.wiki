@@ -68,9 +68,13 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 ```
 bash /home/data/sync/tools/mount_dirs.sh
 ```
-
+От пользователя owner:
 - Настроить Unison у пользователя owner
 - Синхронизироаться через Unison
+- запустить
+```
+bash /tools/setup.sh
+```
 
 ## Cкрипт запуска системы
 
