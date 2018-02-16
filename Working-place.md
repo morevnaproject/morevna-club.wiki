@@ -27,7 +27,8 @@ passwd vocal
 ```
 apt-get install bindfs docker git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
-homebank jekyll filelight kde-config-gtk-style krdc  \
+homebank jekyll filelight \
+kde-config-gtk-style kde-config-tablet krdc  \
 libreoffice \
 shutter smartmontools smplayer ufw
 
