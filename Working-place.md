@@ -27,7 +27,9 @@ passwd vocal
 ```
 apt-get install bindfs docker git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
-homebank jekyll filelight krdc shutter smartmontools smplayer ufw
+homebank jekyll filelight krdc \
+libreoffice \
+shutter smartmontools smplayer ufw
 
 # git-lfs
 apt-get install git-lfs
@@ -41,6 +43,12 @@ sudo apt-get install syncthing
 
 #TurboVNC
 https://turbovnc.org/
+
+#Chrome
+https://www.google.ru/intl/ru/chrome/
+
+#white cursor (Debian only)
+update-alternatives --config x-cursor-theme
 ```
 
 ## Файлы настроек
