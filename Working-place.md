@@ -25,9 +25,13 @@ passwd vocal
 ## Набор программ
 
 ```
-apt-get install bindfs docker geany homebank jekyll filelight krdc shutter smartmontools smplayer ufw
+apt-get install bindfs docker git geany \
+gtk3-engines-oxygen gtk2-engines-oxygen \
+homebank jekyll filelight krdc shutter smartmontools smplayer ufw
 
- git-lfs
+# git-lfs
+apt-get install git-lfs
+https://git-lfs.github.com/
 
 #syncthing
 curl -s https://syncthing.net/release-key.txt | sudo apt-key add -
@@ -36,7 +40,7 @@ sudo apt-get update
 sudo apt-get install syncthing
 
 #TurboVNC
-
+https://turbovnc.org/
 ```
 
 ## Файлы настроек
@@ -64,6 +68,8 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 ```
 bash /home/data/sync/tools/mount_dirs.sh
 ```
+
+- Настроить Unison у пользователя owner
 
 ## Cкрипт запуска системы
 
