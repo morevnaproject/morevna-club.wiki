@@ -27,7 +27,7 @@ passwd vocal
 ```
 apt-get install bindfs docker git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
-homebank jekyll filelight krdc \
+homebank jekyll filelight kde-config-gtk-style krdc  \
 libreoffice \
 shutter smartmontools smplayer ufw
 
@@ -83,6 +83,7 @@ bash /home/data/sync/tools/mount_dirs.sh
 ```
 bash /tools/setup.sh
 ```
+
 
 ## Cкрипт запуска системы
 
