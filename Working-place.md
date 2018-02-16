@@ -70,6 +70,7 @@ bash /home/data/sync/tools/mount_dirs.sh
 ```
 
 - Настроить Unison у пользователя owner
+- Синхронизироаться через Unison
 
 ## Cкрипт запуска системы
 
