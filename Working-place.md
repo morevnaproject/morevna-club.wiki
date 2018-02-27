@@ -25,7 +25,7 @@ passwd vocal
 ## Набор программ
 
 ```
-apt-get install bindfs docker git geany \
+apt-get install bindfs docker ecryptfs-utils git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
 homebank jekyll filelight \
 kde-config-gtk-style kde-config-tablet krdc  \
