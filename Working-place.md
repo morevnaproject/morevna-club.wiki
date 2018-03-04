@@ -32,6 +32,8 @@ kde-config-gtk-style kde-config-tablet krdc  \
 libreoffice \
 shutter smartmontools smplayer ufw
 
+!!! key-mon avconv
+
 # git-lfs
 apt-get install git-lfs
 https://git-lfs.github.com/
