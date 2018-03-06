@@ -28,11 +28,11 @@ passwd vocal
 apt-get install bindfs docker ecryptfs-utils git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
 homebank jekyll filelight \
-kde-config-gtk-style kde-config-tablet krdc  \
+kde-config-gtk-style kde-config-tablet key-mon krdc  \
 libreoffice \
 shutter smartmontools smplayer ufw
 
-!!! key-mon avconv
+!!! calf-plugins audacity jack
 
 # git-lfs
 apt-get install git-lfs
