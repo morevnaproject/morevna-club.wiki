@@ -33,6 +33,7 @@ libreoffice \
 shutter smartmontools smplayer ufw
 
 !!! calf-plugins audacity jack
+!!! sudo gem install travis -v 1.8.8 --nooc --no-ri
 
 # git-lfs
 apt-get install git-lfs
