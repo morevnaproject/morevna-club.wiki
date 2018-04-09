@@ -30,6 +30,7 @@ gtk3-engines-oxygen gtk2-engines-oxygen \
 homebank jekyll filelight \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
 libreoffice \
+printer-driver-foo2zjs \
 shutter smartmontools smplayer ufw
 
 !!! calf-plugins audacity jack
