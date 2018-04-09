@@ -97,11 +97,16 @@ bash /tools/setup.sh
 - запустить syncthing
 - запустить /home/etc/rc.local
 
+## Скрипт клонирования
+
+Список игнорирования
+- /root/.ecryptfs
+- /home/
+
 ## Прочие настройки
 
 - /etc/rsyncd.conf.rescue - файл-шаблон для клонирования системы с текущего устройства
 - /etc/rsyncd.pass.rescue - пароль к нему
-- 
 
 
 
