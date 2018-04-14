@@ -72,6 +72,8 @@ echo "studio-3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 mkdir -p /home/data/sync/
 chown -R `head -n 1 /home/etc/owner` /home/data/sync/
+mkdir -p /tools
+chown -R `head -n 1 /home/etc/owner` /tools
 ```
 
 - Установить имя пользователя и пароль Syncthing - http://127.0.0.1:8384/
