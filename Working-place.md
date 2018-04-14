@@ -107,6 +107,6 @@ bash /tools/setup.sh
 
 - /etc/rsyncd.conf.rescue - файл-шаблон для клонирования системы с текущего устройства
 - /etc/rsyncd.pass.rescue - пароль к нему
-
+- /etc/profile.d/morevna.sh - пути к программам из облака
 
 
