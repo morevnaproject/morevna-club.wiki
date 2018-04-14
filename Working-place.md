@@ -116,3 +116,9 @@ bash /tools/setup.sh
 - /home/data/work/tools/ to /tools/
 - Update Syncthing config paths
 - Update Unison paths
+- bash /home/data/sync/tools/mount_dirs.sh
+- Unison
+- Start Syncthing
+- Установить имя пользователя и пароль Syncthing - http://127.0.0.1:8384/
+- Set default path - /home/data/sync
+- Добавить master (и cloud?), поставить опцию автоматичски добавлять новые шары.
