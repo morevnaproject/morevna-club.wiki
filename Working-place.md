@@ -110,4 +110,9 @@ bash /tools/setup.sh
 - /etc/rsyncd.pass.rescue - пароль к нему
 - /etc/profile.d/morevna.sh - пути к программам из облака
 
-
+## Миграция
+- ~/syncthing/ to /home/data/sync/
+- ~/0-work/ to /home/data/work/
+- /home/data/work/tools/ to /tools/
+- Update Syncthing config paths
+- Update Unison paths
