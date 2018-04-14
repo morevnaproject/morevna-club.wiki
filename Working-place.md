@@ -77,9 +77,10 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 - Установить имя пользователя и пароль Syncthing - http://127.0.0.1:8384/
 - Set default path - /home/data/sync
 - Добавить master (и cloud?), поставить опцию автоматичски добавлять новые шары.
+- Синхронизировать "tools" в "/tools"
 
 ```
-bash /home/data/sync/tools/mount_dirs.sh
+bash /tools/mount_dirs.sh
 ```
 От пользователя owner:
 - Настроить Unison у пользователя owner
@@ -93,7 +94,7 @@ bash /tools/setup.sh
 ## Cкрипт запуска системы
 
 - установить имя хоста (хак для Afanasy)
-- запустить /home/data/tools/mount_links.sh
+- запустить /tools/mount_links.sh
 - запустить syncthing
 - запустить /home/etc/rc.local
 
