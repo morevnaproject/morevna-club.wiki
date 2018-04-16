@@ -25,15 +25,15 @@ passwd vocal
 ## Набор программ
 
 ```
-apt-get install bindfs docker ecryptfs-utils git geany \
+apt-get install audacity bindfs cachefilesd docker ecryptfs-utils git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
-homebank jekyll filelight \
+homebank jackd2 jekyll filelight \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
 libreoffice \
 printer-driver-foo2zjs \
 shutter smartmontools smplayer ufw
 
-!!! calf-plugins audacity jack
+!!! calf-plugins  
 !!! sudo gem install travis -v 1.8.8 --nooc --no-ri
 
 # git-lfs
@@ -54,6 +54,17 @@ https://www.google.ru/intl/ru/chrome/
 
 #white cursor (Debian only)
 update-alternatives --config x-cursor-theme
+
+# настроить NFS-Cache
+nano /etc/fstab
+> 192.168.2.2:/home/data /home/data nfs fsc,noauto 0 0
+nano /etc/default/cachefilesd
+> RUN=yes
+nano /etc/cachefilesd.conf
+> dir /home/nfscache
+mkdir /home/nfscache
+chmod u+rwx /home/nfscache
+chmod go-w /home/nfscache
 ```
 
 ## Файлы настроек
