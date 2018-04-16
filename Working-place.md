@@ -65,6 +65,11 @@ nano /etc/cachefilesd.conf
 mkdir /home/nfscache
 chmod u+rwx /home/nfscache
 chmod go-w /home/nfscache
+
+# Старт rc.local после инициализации сети:
+nano /lib/systemd/system/rc-local.service
+> After=network-online.target
+systemctl enable NetworkManager-wait-online
 ```
 
 ## Файлы настроек
