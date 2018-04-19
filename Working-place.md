@@ -77,6 +77,7 @@ systemctl enable NetworkManager-wait-online
 - /home/etc/owner - определяет имя пользователя владельца
 - /home/etc/hostname - host name
 - /home/etc/rc.local - специфичные настройки
+- /home/etc/nfs - определяет нужно ли монтировать nfs при загрузке
 - /home/sync/tools
 
 ```
@@ -124,7 +125,6 @@ bash /tools/setup.sh
 
 - /etc/rsyncd.conf.rescue - файл-шаблон для клонирования системы с текущего устройства
 - /etc/rsyncd.pass.rescue - пароль к нему
-- /etc/profile.d/morevna.sh - пути к программам из облака
 
 ## Миграция
 - ~/syncthing/ to /home/data/sync/
