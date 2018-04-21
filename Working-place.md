@@ -25,16 +25,13 @@ passwd vocal
 ## Набор программ
 
 ```
-apt-get install audacity bindfs cachefilesd docker ecryptfs-utils git geany \
+apt-get install audacity bindfs cachefilesd calf-plugins   docker ecryptfs-utils git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
 homebank jackd2 jekyll filelight \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
 libreoffice \
 printer-driver-foo2zjs \
-shutter smartmontools smplayer ufw
-
-!!! calf-plugins  
-!!! sudo gem install travis -v 1.8.8 --nooc --no-ri
+shutter smartmontools smplayer travis ufw
 
 # git-lfs
 apt-get install git-lfs
@@ -45,6 +42,10 @@ curl -s https://syncthing.net/release-key.txt | sudo apt-key add -
 echo "deb https://apt.syncthing.net/ syncthing stable" | sudo tee /etc/apt/sources.list.d/syncthing.list
 sudo apt-get update
 sudo apt-get install syncthing
+
+#Ansible
+http://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html
+
 
 #TurboVNC
 https://turbovnc.org/
