@@ -31,7 +31,7 @@ homebank jackd2 jekyll filelight \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
 libreoffice mpg123 \
 printer-driver-foo2zjs \
-shutter smartmontools smplayer travis ufw vorbis-tools  
+shutter smartmontools smplayer sox travis ufw vorbis-tools  
 
 # git-lfs
 apt-get install git-lfs
