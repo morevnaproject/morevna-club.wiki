@@ -25,13 +25,13 @@ passwd vocal
 ## Набор программ
 
 ```
-apt-get install audacity bindfs cachefilesd calf-plugins   docker ecryptfs-utils git geany \
+apt-get install audacity bindfs cachefilesd calf-plugins   docker ecryptfs-utils gimp git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
 homebank jackd2 jekyll filelight \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
-libreoffice \
+libreoffice mpg123 \
 printer-driver-foo2zjs \
-shutter smartmontools smplayer travis ufw
+shutter smartmontools smplayer travis ufw vorbis-tools  
 
 # git-lfs
 apt-get install git-lfs
