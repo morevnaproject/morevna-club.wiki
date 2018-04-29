@@ -31,6 +31,7 @@ homebank jackd2 jekyll filelight \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
 libreoffice mpg123 \
 printer-driver-foo2zjs \
+hyphen-ru hunspell-ru kde-l10n-ru libreoffice-l10n-ru \
 shutter smartmontools smplayer sox travis ufw vorbis-tools  
 
 # git-lfs
