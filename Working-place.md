@@ -57,6 +57,10 @@ https://www.google.ru/intl/ru/chrome/
 #white cursor (Debian only)
 update-alternatives --config x-cursor-theme
 
+#Grub - https://possiblelossofprecision.net/?p=1334
+nano /etc/default/grub
+```GRUB_DEFAULT=saved```
+
 # настроить NFS-Cache
 nano /etc/fstab
 > 192.168.2.2:/home/data /home/data nfs fsc,noauto 0 0
