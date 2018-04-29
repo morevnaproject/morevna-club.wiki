@@ -92,7 +92,7 @@ echo "konstantin" > /home/etc/owner
 echo "studio-3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 ```
-Если не NFS:
+Если не NFS (начало):
 ```
 mkdir -p /home/data/sync/
 chown -R `head -n 1 /home/etc/owner` /home/data/sync/
@@ -103,16 +103,16 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 - Добавить master (и cloud?), поставить опцию автоматичски добавлять новые шары.
 - Синхронизировать "tools" в "/home/data/sync/tools"
 
+Если не NFS (конец)
+
 ```
 bash /home/data/sync/tools/mount_dirs.sh
+bash /home/data/sync/tools/setup.sh
 ```
 От пользователя owner:
 - Настроить Unison у пользователя owner
-- Синхронизироаться через Unison
-- запустить
-```
-bash /tools/setup.sh
-```
+- Синхронизироаться через Unison (tools)
+- Синхронизироаться через Unison (work)
 
 
 ## Cкрипт запуска системы
