@@ -82,6 +82,8 @@ systemctl enable NetworkManager-wait-online
 - /home/etc/nfs - определяет нужно ли монтировать nfs при загрузке
 - /home/sync/tools
 
+## Подготовка рабочего места
+
 ```
 mkdir /home/etc
 chown root /home/etc
@@ -89,6 +91,9 @@ chmod 700 /home/etc/
 echo "konstantin" > /home/etc/owner
 echo "studio-3" > /home/etc/hostname
 scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
+```
+Если не NFS:
+```
 mkdir -p /home/data/sync/
 chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 ```
