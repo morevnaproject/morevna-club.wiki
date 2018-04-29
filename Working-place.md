@@ -84,6 +84,7 @@ systemctl enable NetworkManager-wait-online
 - /home/etc/hostname - host name
 - /home/etc/rc.local - специфичные настройки
 - /home/etc/nfs - определяет нужно ли монтировать nfs при загрузке
+- /home/etc/windows - должен ли Grub загружать windows по-умолчанию
 - /home/sync/tools
 
 ## Подготовка рабочего места
