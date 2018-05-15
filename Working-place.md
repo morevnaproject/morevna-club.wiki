@@ -85,7 +85,6 @@ systemctl enable NetworkManager-wait-online
 - /home/etc/rc.local - специфичные настройки
 - /home/etc/nfs - определяет нужно ли монтировать nfs при загрузке
 - /home/etc/windows - должен ли Grub загружать windows по-умолчанию
-- /home/sync/tools
 
 ## Подготовка рабочего места
 
@@ -114,7 +113,9 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 bash /home/data/sync/tools/mount_dirs.sh
 bash /home/data/sync/tools/setup.sh
 ```
-От пользователя owner:
+Перелогиниться.
+
+И потом от пользователя owner:
 - Настроить Unison у пользователя owner
 - Синхронизироаться через Unison (tools)
 - Синхронизироаться через Unison (work)
