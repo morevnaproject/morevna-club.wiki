@@ -24,6 +24,12 @@ passwd vocal
 
 ## Набор программ
 
+Edit /etc/apt/sources.list, add "contrib" and "non-free" to jessie-backports entry.
+```
+deb http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-free
+deb-src http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-free
+```
+
 ```
 apt-get install audacity bindfs cachefilesd calf-plugins   docker ecryptfs-utils gimp git geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
