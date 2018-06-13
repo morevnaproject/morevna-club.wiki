@@ -58,6 +58,7 @@ http://docs.ansible.com/ansible/latest/installation_guide/intro_installation.htm
 # CGRU Afanasy
 http://cgru.info/downloads
 echo morevna > /opt/cgru/afanasy/nonrootuser
+echo 'export BLENDER_LOCATION="/tools/bin"' > locate_blender.sh
 nano /opt/cgru/config.json
 ```
 {"cgru_config":{
