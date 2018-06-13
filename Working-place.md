@@ -58,6 +58,15 @@ http://docs.ansible.com/ansible/latest/installation_guide/intro_installation.htm
 # CGRU Afanasy
 http://cgru.info/downloads
 echo morevna > /opt/cgru/afanasy/nonrootuser
+nano /opt/cgru/config.json
+```
+{"cgru_config":{
+                "af_servername":"192.168.2.2",
+
+                "":""
+        }
+}
+```
 
 #TurboVNC
 https://turbovnc.org/
