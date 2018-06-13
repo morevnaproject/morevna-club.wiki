@@ -61,17 +61,18 @@ install_cgru.sh
 install_afserver.sh #Server
 echo morevna > /opt/cgru/afanasy/nonrootuser
 nano /opt/cgru/software_setup/setup_blender.sh
-```export BLENDER_LOCATION="/tools/bin"```
+export BLENDER_LOCATION="/tools/bin"
+
 echo 'export BLENDER_LOCATION="/tools/bin"' > locate_blender.sh
 nano /opt/cgru/config.json
-```
+
 {"cgru_config":{
                 "af_servername":"192.168.2.2",
 
                 "":""
         }
 }
-```
+
 /etc/init.d/afrender restart
 /etc/init.d/afserver restart #Server
 
