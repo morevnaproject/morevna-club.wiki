@@ -55,6 +55,9 @@ sudo apt-get install syncthing
 #Ansible
 http://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html
 
+# CGRU Afanasy
+http://cgru.info/downloads
+echo morevna > /opt/cgru/afanasy/nonrootuser
 
 #TurboVNC
 https://turbovnc.org/
