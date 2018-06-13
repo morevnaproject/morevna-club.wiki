@@ -57,6 +57,8 @@ http://docs.ansible.com/ansible/latest/installation_guide/intro_installation.htm
 
 # CGRU Afanasy
 http://cgru.info/downloads
+install_cgru.sh
+install_afserver.sh #Server
 echo morevna > /opt/cgru/afanasy/nonrootuser
 nano /opt/cgru/software_setup/setup_blender.sh
 ```export BLENDER_LOCATION="/tools/bin"```
@@ -70,6 +72,8 @@ nano /opt/cgru/config.json
         }
 }
 ```
+/etc/init.d/afrender restart
+/etc/init.d/afserver restart #Server
 
 #TurboVNC
 https://turbovnc.org/
