@@ -36,7 +36,7 @@ gimp git git-gui gitk geany \
 gtk3-engines-oxygen gtk2-engines-oxygen \
 homebank jackd2 jekyll \
 kde-config-gtk-style kde-config-tablet key-mon krdc  \
-libreoffice mpg123 \
+libreoffice mpg123 openssh-server \
 pavucontrol printer-driver-foo2zjs \
 hyphen-ru hunspell-ru kde-l10n-ru libreoffice-l10n-ru \
 mesa-utils \
