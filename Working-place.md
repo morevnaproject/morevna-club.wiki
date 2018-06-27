@@ -142,8 +142,7 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 - sudo bash /home/data/sync/tools/mount_dirs.sh
 - bash /home/data/sync/tools/setup.sh
 - /usr/bin/unison-2.40 tools -auto -batch
-- sudo -u morevna /home/data/sync/tools/setup.sh
-- sudo -u morevna /usr/bin/unison-2.40 tools -auto -batch
+- sudo -u morevna bash /home/morevna/tools/setup.sh
 ```
 
 Перелогиниться.
