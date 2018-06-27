@@ -120,7 +120,6 @@ chown root /home/etc
 chmod 700 /home/etc/
 echo "konstantin" > /home/etc/owner
 echo "studio-3" > /home/etc/hostname
-scp konstantin@192.168.2.2:/etc/rc.local /etc/rc.local
 ```
 Если не NFS (начало):
 ```
@@ -135,16 +134,26 @@ chown -R `head -n 1 /home/etc/owner` /home/data/sync/
 
 Если не NFS (конец)
 
+
+
+От пользователя owner:
+
 ```
-bash /home/data/sync/tools/mount_dirs.sh
-bash /home/data/sync/tools/setup.sh
+- sudo bash /home/data/sync/tools/mount_dirs.sh
+- bash /home/data/sync/tools/setup.sh
+- /usr/bin/unison-2.40 tools -auto -batch
+- sudo -u morevna /home/data/sync/tools/setup.sh
+- sudo -u morevna /usr/bin/unison-2.40 tools -auto -batch
 ```
+
 Перелогиниться.
 
-И потом от пользователя owner:
-- Настроить Unison у пользователя owner
-- Синхронизироаться через Unison (tools)
-- Синхронизироаться через Unison (work)
+Если NFS (начало)
+
+- Назначить IP для компьютера в DSL-роутере
+- Добавить IP-адрес в /home/konstantin/0-work/tools/ansible/hosts
+
+Если NFS (конец)
 
 
 ## Cкрипт запуска системы
