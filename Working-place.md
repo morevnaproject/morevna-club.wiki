@@ -34,11 +34,10 @@ deb-src http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-
 apt-get install audacity bindfs cachefilesd calf-plugins   docker ecryptfs-utils  filelight \
 gimp git git-gui gitk geany \
 gtk3-engines-oxygen gtk2-engines-oxygen gparted \
-homebank jackd2 jekyll \
-kde-config-gtk-style kde-config-tablet key-mon krdc  \
-libreoffice mpg123 openssh-server \
-pavucontrol printer-driver-foo2zjs \
-hyphen-ru hunspell-ru kde-l10n-ru libreoffice-l10n-ru \
+homebank hyphen-ru hunspell-ru jackd2 jekyll \
+kde-config-gtk-style kde-config-tablet kde-l10n-ru key-mon krdc  \
+libreoffice libreoffice-l10n-ru mpg123 openssh-server \
+pavucontrol printer-driver-foo2zjs revelation \
 mesa-utils \
 shutter smartmontools smplayer sox travis ufw unrar vorbis-tools  
 
