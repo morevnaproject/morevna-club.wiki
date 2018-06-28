@@ -58,6 +58,8 @@ http://docs.ansible.com/ansible/latest/installation_guide/intro_installation.htm
 http://cgru.info/downloads
 install_cgru.sh
 install_afserver.sh #Server
+sudo update-rc.d -f afrender remove
+sudo update-rc.d -f afserver remove
 echo morevna > /opt/cgru/afanasy/nonrootuser
 nano /opt/cgru/software_setup/setup_blender.sh
 export BLENDER_LOCATION="/tools/bin"
