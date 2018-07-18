@@ -32,7 +32,7 @@ deb-src http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-
 
 ```
 apt-get install audacity bindfs cachefilesd calf-plugins   docker ecryptfs-utils  filelight \
-gimp git git-gui gitk geany \
+gimp git git-gui gitk geany gnome-disk-utility \
 gtk3-engines-oxygen gtk2-engines-oxygen gparted \
 homebank hyphen-ru hunspell-ru jackd2 jekyll \
 kde-config-gtk-style kde-config-tablet kde-l10n-ru key-mon krdc  \
