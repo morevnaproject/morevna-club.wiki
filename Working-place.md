@@ -82,6 +82,9 @@ https://turbovnc.org/
 #Chrome
 https://www.google.ru/intl/ru/chrome/
 
+#KitScenarist
+https://kitscenarist.ru/download.html
+
 #white cursor (Debian only)
 update-alternatives --config x-cursor-theme
 
