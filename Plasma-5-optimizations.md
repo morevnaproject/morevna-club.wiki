@@ -1,0 +1,1 @@
+* https://askubuntu.com/questions/762062/akonadi-services-and-mysqld-use-too-much-memory-in-kubuntu-16-04
