@@ -42,6 +42,9 @@ pavucontrol printer-driver-foo2zjs revelation \
 mesa-utils \
 shutter smartmontools smplayer sox stow travis ufw unrar vorbis-tools  
 
+# Linux Wacom driver requirements
+apt-get install linux-headers-$(uname -r) build-essential autoconf
+
 # git-lfs
 apt-get install git-lfs
 https://git-lfs.github.com/
