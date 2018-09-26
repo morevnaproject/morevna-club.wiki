@@ -43,7 +43,8 @@ mesa-utils \
 shutter smartmontools smplayer sox stow travis ufw unrar vorbis-tools  
 
 # Linux Wacom driver requirements
-apt-get install linux-headers-$(uname -r) build-essential autoconf
+apt-get remove xserver-xorg-input-wacom 
+apt-get install linux-headers-$(uname -r) build-essential autoconf pkg-config make xutils-dev libtool xserver-xorg-dev libx11-dev libxi-dev libxrandr-dev libxinerama-dev libudev-dev
 
 # git-lfs
 apt-get install git-lfs
