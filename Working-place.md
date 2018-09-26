@@ -40,7 +40,7 @@ kde-config-gtk-style kde-config-tablet kde-l10n-ru key-mon krdc  \
 libreoffice libreoffice-l10n-ru mpg123 nvidia-detect openssh-server \
 pavucontrol printer-driver-foo2zjs revelation \
 mesa-utils \
-shutter smartmontools smplayer sox travis ufw unrar vorbis-tools  
+shutter smartmontools smplayer sox stow travis ufw unrar vorbis-tools  
 
 # git-lfs
 apt-get install git-lfs
