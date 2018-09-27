@@ -36,7 +36,7 @@ ecryptfs-utils exfat-fuse exfat-utils  filelight \
 gimp git git-gui gitk geany gnome-disk-utility \
 gtk3-engines-oxygen gtk2-engines-oxygen gparted \
 homebank hyphen-ru hunspell-ru jackd2 jekyll \
-kde-config-gtk-style kde-config-tablet kde-l10n-ru key-mon krdc  \
+kde-config-gtk-style kde-config-tablet kde-l10n-ru key-mon kphotoalbum krdc  \
 libreoffice libreoffice-l10n-ru mpg123 nvidia-detect openssh-server \
 pavucontrol printer-driver-foo2zjs revelation \
 mesa-utils \
