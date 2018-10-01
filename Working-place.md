@@ -1,13 +1,14 @@
 
 ## Basic
 ```
-# Grub
+# Убедиться что в настройках Grub стоит правильная система по-умолчанию
 - https://possiblelossofprecision.net/?p=1334
+grep ^menuentry /boot/grub2/grub.cfg | cut -d "'" -f2
 nano /etc/default/grub
-GRUB_DEFAULT=saved
+GRUB_DEFAULT="FULL MENU ENTRY NAME"
 
 
-# настроить NFS-Cache
+# Настроить NFS-Cache
 
 apt-get install bindfs nfs-common cachefilesd ecryptfs-utils 
 nano /etc/fstab
@@ -20,10 +21,21 @@ mkdir /home/nfscache
 chmod u+rwx /home/nfscache
 chmod go-w /home/nfscache
 
+# Скопировать /etc/rc.local
+rsync -azP -H --progress --numeric-ids rsync://rescue@192.168.2.2/studio_root_debian/etc/rc.local /etc/rc.local
+
 # Старт rc.local после инициализации сети:
 nano /lib/systemd/system/rc-local.service
 > After=network-online.target
 systemctl enable NetworkManager-wait-online
+systemctl enable rc-local
+
+# Скопировать папку /tools
+- sudo bash /home/data/sync/tools/mount_dirs.sh
+Далее от пользователя "owner":
+- bash /home/data/sync/tools/setup.sh
+- /usr/bin/unison-2.40 tools -auto -batch
+
 ```
 
 ## Пользователи
