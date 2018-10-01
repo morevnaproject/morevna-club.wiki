@@ -82,6 +82,9 @@ nano /opt/cgru/config.json
 /etc/init.d/afrender restart
 /etc/init.d/afserver restart #Server
 
+# Wacom GUI
+https://github.com/tb2097/wacom-gui
+
 #TurboVNC
 https://turbovnc.org/
 
