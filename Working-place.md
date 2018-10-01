@@ -1,3 +1,31 @@
+
+## Basic
+```
+# Grub
+- https://possiblelossofprecision.net/?p=1334
+nano /etc/default/grub
+GRUB_DEFAULT=saved
+
+
+# настроить NFS-Cache
+
+apt-get install bindfs nfs-common cachefilesd ecryptfs-utils 
+nano /etc/fstab
+> 192.168.2.2:/home/data /home/data nfs fsc,noauto 0 0
+nano /etc/default/cachefilesd
+> RUN=yes
+nano /etc/cachefilesd.conf
+> dir /home/nfscache
+mkdir /home/nfscache
+chmod u+rwx /home/nfscache
+chmod go-w /home/nfscache
+
+# Старт rc.local после инициализации сети:
+nano /lib/systemd/system/rc-local.service
+> After=network-online.target
+systemctl enable NetworkManager-wait-online
+```
+
 ## Пользователи
 
 - konstantin - 1111
@@ -38,7 +66,7 @@ gimp git git-gui gitk geany gnome-disk-utility \
 gtk3-engines-oxygen gtk2-engines-oxygen gparted \
 homebank hyphen-ru hunspell-ru jackd2 jekyll \
 kde-config-gtk-style kde-config-tablet kde-l10n-ru key-mon kphotoalbum krdc  \
-libreoffice libreoffice-l10n-ru mpg123 nautilus-actions nvidia-detect openssh-server \
+libreoffice libreoffice-l10n-ru mpg123 nautilus-actions nfs-common nvidia-detect openssh-server \
 pavucontrol printer-driver-foo2zjs revelation \
 mesa-utils \
 shutter smartmontools smplayer sox stow travis ufw unrar vorbis-tools  
@@ -96,26 +124,6 @@ https://kitscenarist.ru/download.html
 
 #white cursor (Debian only)
 update-alternatives --config x-cursor-theme
-
-#Grub - https://possiblelossofprecision.net/?p=1334
-nano /etc/default/grub
-```GRUB_DEFAULT=saved```
-
-# настроить NFS-Cache
-nano /etc/fstab
-> 192.168.2.2:/home/data /home/data nfs fsc,noauto 0 0
-nano /etc/default/cachefilesd
-> RUN=yes
-nano /etc/cachefilesd.conf
-> dir /home/nfscache
-mkdir /home/nfscache
-chmod u+rwx /home/nfscache
-chmod go-w /home/nfscache
-
-# Старт rc.local после инициализации сети:
-nano /lib/systemd/system/rc-local.service
-> After=network-online.target
-systemctl enable NetworkManager-wait-online
 ```
 
 ## Файлы настроек
