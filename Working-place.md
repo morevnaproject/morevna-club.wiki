@@ -1,5 +1,5 @@
 
-## Basic
+## System Configuration
 ```
 # disk labels
 e2label device STUDIO_ROOT
@@ -31,20 +31,16 @@ chmod go-w /home/nfscache
 rsync -azP -H --progress --numeric-ids rsync://rescue@192.168.2.2/studio_root_debian/etc/rc.local /etc/rc.local
 
 # Старт rc.local после инициализации сети:
+# https://askubuntu.com/questions/882123/rc-local-only-executing-after-connecting-to-ethernet
+# https://unix.stackexchange.com/questions/126009/cause-a-script-to-execute-after-networking-has-started
 nano /lib/systemd/system/rc-local.service
 > After=network-online.target
-systemctl enable NetworkManager-wait-online
-systemctl enable rc-local
+> Wants=network-online.target
+systemctl enable NetworkManager-wait-online # on Debian 8
 
-# Скопировать папку /tools
-- sudo bash /home/data/sync/tools/mount_dirs.sh
-Далее от пользователя "owner":
-- bash /home/data/sync/tools/setup.sh
-- /usr/bin/unison-2.40 tools -auto -batch
 
-```
 
-## Пользователи
+# Пользователи
 
 - konstantin - 1111
 - morevna - 2222
@@ -53,7 +49,6 @@ systemctl enable rc-local
 - nastya - 1002
 - vocal - 1003
 
-```
 useradd -m -k /etc/skel/ -s /bin/bash -u 1111 konstantin
 passwd konstantin
 useradd -m -k /etc/skel/ -s /bin/bash -u 2222 morevna
@@ -66,7 +61,16 @@ useradd -m -k /etc/skel/ -s /bin/bash -u 1002 nastya
 passwd nastya
 useradd -m -k /etc/skel/ -s /bin/bash -u 1003 vocal
 passwd vocal
+
+# Скопировать папку /tools
+- sudo bash /home/data/sync/tools/mount_dirs.sh
+Далее от пользователя "owner":
+- bash /home/data/sync/tools/setup.sh
+- /usr/bin/unison-2.40 tools -auto -batch
+
 ```
+
+
 
 ## Набор программ
 
