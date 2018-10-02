@@ -1,6 +1,12 @@
 
 ## Basic
 ```
+# disk labels
+e2label device STUDIO_ROOT
+nano /etc/fstab
+> LABEL=STUDIO_ROOT /               ext4    errors=remount-ro 0       1
+> LABEL=STUDIO_HOME /home           ext4    defaults        0       2
+
 # Убедиться что в настройках Grub стоит правильная система по-умолчанию
 - https://possiblelossofprecision.net/?p=1334
 grep ^menuentry /boot/grub2/grub.cfg | cut -d "'" -f2
