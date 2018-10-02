@@ -39,7 +39,6 @@ nano /lib/systemd/system/rc-local.service
 systemctl enable NetworkManager-wait-online # on Debian 8
 
 
-
 # Пользователи
 
 - konstantin - 1111
@@ -67,6 +66,18 @@ passwd vocal
 Далее от пользователя "owner":
 - bash /home/data/sync/tools/setup.sh
 - /usr/bin/unison-2.40 tools -auto -batch
+
+# Отключить эффекты MATE
+# https://sites.google.com/site/easylinuxtipsproject/3#TOC-Turn-off-visual-effects-in-Cinnamon
+
+a. Menu button - Preferences - Windows
+Tab General: deselect: Enable software compositing window manager
+
+b. Menu button - Preferences - Desktop settings
+Click Windows - section Window Manager: set it to plain Marco (instead of Marco + Compositing).
+
+c. Remove Compiz:
+sudo apt-get remove compiz-core
 
 ```
 
