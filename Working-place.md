@@ -16,7 +16,7 @@ GRUB_DEFAULT="FULL MENU ENTRY NAME"
 
 # Настроить NFS-Cache
 
-apt-get install bindfs nfs-common cachefilesd ecryptfs-utils 
+apt-get install bindfs nfs-common nfs-kernel-server  cachefilesd ecryptfs-utils 
 nano /etc/fstab
 > 192.168.2.2:/home/data /home/data nfs fsc,noauto 0 0
 nano /etc/default/cachefilesd
