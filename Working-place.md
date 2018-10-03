@@ -1,9 +1,9 @@
 
 ## System Configuration
 
+```
 echo "mint" > /linux-version.txt
 
-```
 # disk labels
 e2label device STUDIO_ROOT
 nano /etc/fstab
@@ -69,7 +69,7 @@ passwd vocal
 - sudo bash /home/data/sync/tools/mount_dirs.sh
 Далее от пользователя "owner":
 - bash /home/data/sync/tools/setup.sh
-- /usr/bin/unison-2.40 tools -auto -batch
+- /usr/bin/unison tools -auto -batch
 
 # Отключить эффекты MATE
 # https://sites.google.com/site/easylinuxtipsproject/3#TOC-Turn-off-visual-effects-in-Cinnamon
