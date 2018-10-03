@@ -100,15 +100,17 @@ apt-get install audacity bindfs cachefilesd calf-plugins \
 caja-actions caja-rename \
 digikam docker \
 ecryptfs-utils exfat-fuse exfat-utils  filelight \
-gimp git git-gui git-lfs gitk geany gnome-disk-utility \
-gtk3-engines-oxygen gtk2-engines-oxygen gparted \
+gimp git git-gui git-lfs gitk geany gnome-disk-utility  gparted \
 homebank hyphen-ru hunspell-ru jackd2 jekyll \
 kde-config-gtk-style kde-l10n-ru key-mon kphotoalbum krdc  \
 libreoffice libreoffice-l10n-ru mpg123 nfs-common openssh-server \
 pavucontrol printer-driver-foo2zjs revelation \
 mesa-utils \
 shutter smartmontools smplayer sox stow travis \
-ufw unison-gtk unrar vorbis-tools xterm   
+ufw unison-gtk unrar vorbis-tools xterm
+
+# Debian 8:
+gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
 
 # Linux Wacom driver requirements
 apt-get remove xserver-xorg-input-wacom 
