@@ -64,6 +64,8 @@ useradd -m -k /etc/skel/ -s /bin/bash -u 1002 nastya
 passwd nastya
 useradd -m -k /etc/skel/ -s /bin/bash -u 1003 vocal
 passwd vocal
+useradd -m -k /etc/skel/ -s /bin/bash -u 1004 template
+passwd template
 
 # Скопировать папку /tools
 - sudo bash /home/data/sync/tools/mount_dirs.sh
@@ -98,7 +100,7 @@ deb-src http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-
 ```
 apt-get install audacity bindfs cachefilesd calf-plugins \
 caja-actions caja-rename \
-digikam docker \
+dconf-editor digikam docker \
 ecryptfs-utils exfat-fuse exfat-utils  filelight \
 gimp git git-gui git-lfs gitk geany gnome-disk-utility  gparted \
 homebank hyphen-ru hunspell-ru jackd2 jekyll \
