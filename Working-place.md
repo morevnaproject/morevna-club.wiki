@@ -1,5 +1,8 @@
 
 ## System Configuration
+
+echo "mint" > /linux-version.txt
+
 ```
 # disk labels
 e2label device STUDIO_ROOT
@@ -33,7 +36,8 @@ rsync -azP -H --progress --numeric-ids rsync://rescue@192.168.2.2/studio_root_de
 # Старт rc.local после инициализации сети:
 # https://askubuntu.com/questions/882123/rc-local-only-executing-after-connecting-to-ethernet
 # https://unix.stackexchange.com/questions/126009/cause-a-script-to-execute-after-networking-has-started
-nano /lib/systemd/system/rc-local.service
+cp /lib/systemd/system/rc-local.service /etc/systemd/system/
+nano /etc/systemd/system/rc-local.service
 > After=network-online.target
 > Wants=network-online.target
 systemctl enable NetworkManager-wait-online # on Debian 8
