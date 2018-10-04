@@ -150,6 +150,10 @@ nano /opt/cgru/config.json
         }
 }
 
+#Ubuntu 18.10
+ln -sf /usr/lib/x86_64-linux-gnu/libpython3.6m.so.1 /usr/lib/x86_64-linux-gnu/libpython3.5m.so.1
+ln -sf /usr/lib/x86_64-linux-gnu/libpython3.6m.so.1.0 /usr/lib/x86_64-linux-gnu/libpython3.5m.so.1.0
+
 /etc/init.d/afrender restart
 /etc/init.d/afserver restart #Server
 
