@@ -114,6 +114,9 @@ ufw unison-gtk unrar vorbis-tools xterm
 # Debian 8:
 gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
 
+# Mint 18.04: gstreamer-plugins-bad crash Caja
+apt-get remove gstreamer1.0-plugins-bad
+
 # Shutter: Enable Edit option
 https://gist.github.com/linuxkathirvel/bbc7f85b97583525fbd14afd21bfaa8c
 wget -q http://mirrors.kernel.org/ubuntu/pool/universe/g/goocanvas/libgoocanvas-common_1.0.0-1_all.deb
