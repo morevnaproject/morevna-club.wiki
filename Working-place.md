@@ -117,6 +117,10 @@ gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
 # Mint 18.04: gstreamer-plugins-bad crash Caja
 apt-get remove gstreamer1.0-plugins-bad
 
+# Mypaint
+apt-get install g++ python-dev libglib2.0-dev python-numpy python-gtk2-dev swig scons gettext liblcms2-dev libjson-c-dev 
+cp /usr/lib/x86_64-linux-gnu/pkgconfig/json-c.pc /usr/lib/x86_64-linux-gnu/pkgconfig/json.pc
+
 # Shutter: Enable Edit option
 https://gist.github.com/linuxkathirvel/bbc7f85b97583525fbd14afd21bfaa8c
 wget -q http://mirrors.kernel.org/ubuntu/pool/universe/g/goocanvas/libgoocanvas-common_1.0.0-1_all.deb
