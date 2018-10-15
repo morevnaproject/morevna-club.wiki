@@ -112,7 +112,7 @@ shutter smartmontools smplayer sox stow travis \
 ufw unison-gtk unrar vorbis-tools xterm
 
 +
-kazam wakeonlan
+ffmpeg wakeonlan
 
 # Debian 8:
 gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
