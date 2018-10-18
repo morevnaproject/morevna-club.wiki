@@ -111,8 +111,13 @@ mesa-utils \
 shutter smartmontools smplayer sox stow travis \
 ufw unison-gtk unrar vorbis-tools xterm
 
-+
-ffmpeg flac wakeonlan python3-setuptools
++++++++++++++++++++++++++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++++++
+ffmpeg flac wakeonlan python3-setuptools cmake
++++++++++++++++++++++++++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++++++
 
 # Debian 8:
 gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
