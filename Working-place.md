@@ -16,6 +16,9 @@ grep ^menuentry /boot/grub2/grub.cfg | cut -d "'" -f2
 nano /etc/default/grub
 GRUB_DEFAULT="FULL MENU ENTRY NAME"
 
+# Install root ssh keys for Ansible
+...
+
 
 # Настроить NFS-Cache
 
