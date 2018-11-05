@@ -117,7 +117,7 @@ ufw unison-gtk unrar vorbis-tools xterm
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
-ffmpeg flac wakeonlan python3-setuptools cmake nemiver inkscape
+ffmpeg flac wakeonlan python3-setuptools cmake nemiver inkscape virtualbox-ext-pack
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
