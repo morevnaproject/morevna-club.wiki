@@ -170,13 +170,35 @@ nano /opt/cgru/software_setup/setup_blender.sh
 export BLENDER_LOCATION="/tools/bin"
 
 nano /opt/cgru/config.json
-
+===========================
 {"cgru_config":{
-                "af_servername":"192.168.2.2",
+	"af_servername":"192.168.2.2",
 
-                "":""
-        }
-}
+"":"Render:",
+
+	"af_render_zombietime":60,
+		"":"If render will not send update its resources for this time(seconds),",
+		"":"server will put it in 'OFFLINE' state.",
+
+	"af_render_exit_no_task_time":-1,
+		"":"Program will exit if there will be no tasks for this time(seconds),",
+		"":"Negative value disables this feature",
+
+	"af_task_update_timeout":30,
+		"":"If task progress (state or percentage) has not been updated for this period,",
+		"":"It wiil considered as an error, and render will be push in error hosts list.",
+
+	"af_task_stop_timeout":30,
+		"":"If render was asked to stop a task, but it did not send task finish message,",
+		"":"it wiil be considered as not running any way.",
+
+	"af_task_progress_change_timeout":1800,
+		"":"If task progress did not change within this time, consider that it is erroneous.",
+		"":"A value of -1 will disable this feature.",
+
+	"":""
+}}
+===========================
 
 #Ubuntu 18.10
 ln -sf /usr/lib/x86_64-linux-gnu/libpython3.6m.so.1 /usr/lib/x86_64-linux-gnu/libpython3.5m.so.1
