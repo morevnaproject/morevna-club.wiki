@@ -56,7 +56,7 @@ WantedBy=var-discourse.mount
 
 
 ```
-/var/discourse
+mkdir /var/discourse
 nano /etc/systemd/system/var-discourse.mount
 ```
 
