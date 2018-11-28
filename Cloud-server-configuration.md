@@ -1,4 +1,5 @@
-1. Mount additional volumes
+## Mount additional volumes
+
 ```
 blkid /dev/nbd1
 nano /etc/systemd/system/home.mount
@@ -46,5 +47,10 @@ systemctl enable home-render.mount
 
 https://www.scaleway.com/docs/attach-and-detach-a-volume-to-an-existing-server/
 
-1. Install  software
+## Install  software
+
 ```apt-get install mc unison```
+
+## Launch services
+
+/var/discourse
