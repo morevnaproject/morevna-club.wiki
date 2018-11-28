@@ -10,76 +10,58 @@ blkid /dev/nbd1
 nano /etc/systemd/system/home.mount
 ```
 
+```
 [Unit]
-
 Description=Mount NDB Volume at boot
 
 [Mount]
-
-What=UUID="**89eb668b-fe38-4131-b681-f72882130850**"
-
+What=UUID="89eb668b-fe38-4131-b681-f72882130850"
 Where=/home
-
 Type=ext4
-
 Options=defaults,rw,noatime
 
 [Install]
-
-WantedBy=**home-render.mount**
+WantedBy=home-render.mount
+```
 
 ```
 blkid /dev/nbd2
 nano /etc/systemd/system/home-render.mount
 ```
 
-
+```
 [Unit]
-
 Description=Mount NDB Volume at boot
 
-
 [Mount]
-
 What=UUID="58a50a1e-c609-42a9-add6-80a0c55093a3"
-
 Where=/home/render
-
 Type=ext4
-
 Options=defaults,rw,noatime
 
-
 [Install]
-
 WantedBy=var-discourse.mount
-
+```
 
 ```
 mkdir /var/discourse
 nano /etc/systemd/system/var-discourse.mount
 ```
 
-
+```
 [Unit]
-
 Description=Mount Discourse dir
 
-
 [Mount]
-
 What=/home/render/discourse
-
 Where=/var/discourse
-
 Type=none
-
 Options=bind
 
 
 [Install]
-
 WantedBy=multi-user.target
+```
 
 ```
 systemctl daemon-reload
