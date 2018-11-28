@@ -1,23 +1,33 @@
 ## Mount additional volumes
 
 ```
+/dev/nbd1 /home  rw,noatime 0 2
+/dev/nbd2 /home/render   rw,noatime 0 2
+```
+
+```
 blkid /dev/nbd1
 nano /etc/systemd/system/home.mount
 ```
 
-```
 [Unit]
+
 Description=Mount NDB Volume at boot
 
 [Mount]
-What=UUID="89eb668b-fe38-4131-b681-f72882130850"
+
+What=UUID="**89eb668b-fe38-4131-b681-f72882130850**"
+
 Where=/home
+
 Type=ext4
-Options=defaults
+
+Options=defaults,rw,noatime
 
 [Install]
-WantedBy=multi-user.target
-```
+
+WantedBy=**home-render.mount**
+
 ```
 blkid /dev/nbd2
 nano /etc/systemd/system/home-render.mount
@@ -31,7 +41,7 @@ Description=Mount NDB Volume at boot
 What=UUID="58a50a1e-c609-42a9-add6-80a0c55093a3"
 Where=/home/render
 Type=ext4
-Options=defaults
+Options=defaults,rw,noatime
 
 [Install]
 WantedBy=multi-user.target
