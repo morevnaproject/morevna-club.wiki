@@ -1,0 +1,42 @@
+1. Mount additional volumes
+```
+blkid /dev/nbd1
+nano /etc/systemd/system/home.mount
+```
+
+```
+[Unit]
+Description=Mount NDB Volume at boot
+
+[Mount]
+What=UUID="89eb668b-fe38-4131-b681-f72882130850"
+Where=/home
+Type=ext4
+Options=defaults
+
+[Install]
+WantedBy=multi-user.target
+```
+```
+blkid /dev/nbd2
+nano /etc/systemd/system/home-render.mount
+```
+
+```
+[Unit]
+Description=Mount NDB Volume at boot
+
+[Mount]
+What=UUID="58a50a1e-c609-42a9-add6-80a0c55093a3"
+Where=/home/render
+Type=ext4
+Options=defaults
+
+[Install]
+WantedBy=multi-user.target
+```
+
+https://www.scaleway.com/docs/attach-and-detach-a-volume-to-an-existing-server/
+
+1. Install  software
+```apt-get install mc unison```
