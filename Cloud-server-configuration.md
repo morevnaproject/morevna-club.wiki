@@ -36,6 +36,14 @@ Options=defaults
 WantedBy=multi-user.target
 ```
 
+```
+systemctl daemon-reload
+systemctl start home.mount
+systemctl enable home.mount
+systemctl start home-render.mount
+systemctl enable home-render.mount
+```
+
 https://www.scaleway.com/docs/attach-and-detach-a-volume-to-an-existing-server/
 
 1. Install  software
