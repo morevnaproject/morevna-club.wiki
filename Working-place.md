@@ -166,8 +166,7 @@ install_afserver.sh #Server
 sudo update-rc.d -f afrender remove
 sudo update-rc.d -f afserver remove
 echo morevna > /opt/cgru/afanasy/nonrootuser
-nano /opt/cgru/software_setup/setup_blender.sh
-export BLENDER_LOCATION="/tools/bin"
+sed -i 's/export BLENDER_LOCATION=.\+/export BLENDER_LOCATION="\/tools\/bin\/"/' /opt/cgru/software_setup/setup_blender.sh
 
 nano /opt/cgru/config.json
 ===========================
