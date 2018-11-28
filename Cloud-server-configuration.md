@@ -21,7 +21,7 @@ Type=ext4
 Options=defaults,rw,noatime
 
 [Install]
-WantedBy=home-render.mount
+WantedBy=multi-user.target
 ```
 
 ```
@@ -40,7 +40,9 @@ Type=ext4
 Options=defaults,rw,noatime
 
 [Install]
-WantedBy=var-discourse.mount
+WantedBy=multi-user.target
+Requires=home.mount
+After=home.mount
 ```
 
 ```
@@ -53,7 +55,7 @@ nano /etc/systemd/system/var-discourse.mount
 Description=Mount Discourse dir
 
 [Mount]
-What=/home/render/discourse
+What=/home/discourse
 Where=/var/discourse
 Type=none
 Options=bind
@@ -61,6 +63,8 @@ Options=bind
 
 [Install]
 WantedBy=multi-user.target
+Requires=home.mount
+After=home.mount
 ```
 
 ```
