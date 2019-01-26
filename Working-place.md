@@ -102,28 +102,22 @@ deb-src http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-
 
 ```
 apt-get install audacity bindfs cachefilesd calf-plugins \
-caja-actions caja-rename \
-dconf-editor digikam docker \
-ecryptfs-utils exfat-fuse exfat-utils  filelight \
+caja-actions caja-rename cmake \
+dconf-editor digikam docker docker.io \
+ecryptfs-utils exfat-fuse exfat-utils  filelight ffmpeg flac formiko \
 gimp git git-gui git-lfs gitk geany gnome-disk-utility  gparted \
-homebank hyphen-ru hunspell-ru jackd2 jekyll \
+homebank hyphen-ru hunspell-ru inkscape jackd2 jekyll \
 kde-config-gtk-style kde-l10n-ru key-mon kphotoalbum krdc  \
-libreoffice libreoffice-l10n-ru mpg123 nfs-common openssh-server \
-pavucontrol printer-driver-foo2zjs revelation \
+libreoffice libreoffice-l10n-ru mpg123 nemiver nfs-common openssh-server \
+pavucontrol php7.2-cli printer-driver-foo2zjs python3-setuptools revelation \
 mesa-utils \
 shutter smartmontools smplayer sox stow travis \
-ufw unison-gtk unrar vorbis-tools xterm
+ufw unison-gtk unrar virtualbox-ext-pack vorbis-tools wakeonlan wine-stable wine32 xterm
 
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
-ffmpeg flac formiko wakeonlan python3-setuptools cmake nemiver inkscape virtualbox-ext-pack wine-stable wine32 docker.io
-++++++ Iphone +++++
-ideviceinstaller python-imobiledevice libimobiledevice-utils python-plist ifuse
-++++++ Aegisub +++++++
-add-apt-repository ppa:alex-p/aegisub
-apt-get update
-apt-get install aegisub
+
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
 +++++++++++++++++++++++++++++++++++++++++++++++++
@@ -133,6 +127,14 @@ gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
 
 # Mint 18.04: gstreamer-plugins-bad crash Caja
 apt-get remove gstreamer1.0-plugins-bad
+
+# Iphone
+apt install ideviceinstaller python-imobiledevice libimobiledevice-utils python-plist ifuse
+
+# Aegisub
+add-apt-repository ppa:alex-p/aegisub
+apt-get update
+apt-get install aegisub
 
 # Mypaint
 apt-get install g++ python-dev libglib2.0-dev python-numpy python-gtk2-dev swig scons gettext liblcms2-dev libjson-c-dev 
