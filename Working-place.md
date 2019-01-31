@@ -128,6 +128,12 @@ gtk2-engines-oxygen gtk3-engines-oxygen  nvidia-detect
 # Mint 18.04: gstreamer-plugins-bad crash Caja
 apt-get remove gstreamer1.0-plugins-bad
 
+# Docker-compose
+# see latest release number at https://github.com/docker/compose/releases
+sudo curl -L "https://github.com/docker/compose/releases/download/1.23.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+
+
 # Iphone
 apt install ideviceinstaller python-imobiledevice libimobiledevice-utils python-plist ifuse
 
