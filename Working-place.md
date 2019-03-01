@@ -146,6 +146,11 @@ apt-get install aegisub
 apt-get install g++ python-dev libglib2.0-dev python-numpy python-gtk2-dev swig scons gettext liblcms2-dev libjson-c-dev 
 cp /usr/lib/x86_64-linux-gnu/pkgconfig/json-c.pc /usr/lib/x86_64-linux-gnu/pkgconfig/json.pc
 
+# AzPainter
+add-apt-repository ppa:alex-p/azpainter
+apt-get update
+apt-get install azpainter
+
 # Shutter: Enable Edit option
 https://gist.github.com/linuxkathirvel/bbc7f85b97583525fbd14afd21bfaa8c
 wget -q http://mirrors.kernel.org/ubuntu/pool/universe/g/goocanvas/libgoocanvas-common_1.0.0-1_all.deb
