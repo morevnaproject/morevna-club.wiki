@@ -105,7 +105,7 @@ apt-get install audacity bindfs cachefilesd calf-plugins \
 caja-actions caja-rename cmake \
 dconf-editor digikam docker docker.io \
 ecryptfs-utils exfat-fuse exfat-utils  filelight ffmpeg flac formiko \
-gimp git git-gui git-lfs gitk geany gnome-disk-utility  gparted \
+gamin gimp git git-gui git-lfs gitk geany gnome-disk-utility  gparted \
 homebank hyphen-ru hunspell-ru inkscape jackd2 jekyll \
 kde-config-gtk-style kde-l10n-ru key-mon kphotoalbum krdc  \
 libreoffice libreoffice-l10n-ru mpg123 nemiver nfs-common openssh-server \
