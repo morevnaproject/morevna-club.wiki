@@ -104,7 +104,7 @@ deb-src http://debian.mirrors.ovh.net/debian/ jessie-backports main contrib non-
 apt-get install audacity bindfs cachefilesd calf-plugins \
 caja-actions caja-rename cmake \
 dconf-editor digikam docker docker.io \
-ecryptfs-utils exfat-fuse exfat-utils  filelight ffmpeg flac formiko \
+ecryptfs-utils exfat-fuse exfat-utils  filelight fileschanged ffmpeg flac formiko \
 gamin gimp git git-gui git-lfs gitk geany gnome-disk-utility  gparted \
 homebank hyphen-ru hunspell-ru inkscape jackd2 jekyll \
 kde-config-gtk-style kde-l10n-ru key-mon kphotoalbum krdc  \
