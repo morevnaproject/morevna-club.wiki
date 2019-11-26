@@ -222,8 +222,20 @@ https://www.google.ru/intl/ru/chrome/
 #KitScenarist
 https://kitscenarist.ru/download.html
 
-#white cursor (Debian only)
-update-alternatives --config x-cursor-theme
+# AverMedia driver - https://www.qsl.net/ew1ln/cx231xx.html
+nano /etc/udev/rules.d/usb_ezmaker.rules
+=================================
+# load cx231xx for DVD EZMaker7
+
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="07ca", ATTRS{idProduct}=="c039", RUN+="/sbin/modprobe cx231xx" ,\
+RUN+="/bin/sh -c 'echo 07ca c039 0 1f4d 0102 > /sys/bus/usb/drivers/cx231xx/new_id'"
+
+# and unload after remove (in console, without X)
+
+ACTION=="remove", SUBSYSTEMS=="usb", ATTRS{idVendor}=="07ca", ATTRS{idProduct}=="c039", \
+RUN+="/sbin/rmmod cx231xx_alsa", RUN+="/sbin/rmmod cx231xx", \
+RUN+="/bin/sh -c 'echo 07ca c039 > /sys/bus/usb/drivers/cx231xx/remove_id'"
+=================================
 ```
 
 ## Файлы настроек
