@@ -48,27 +48,13 @@ systemctl enable NetworkManager-wait-online # on Debian 8
 
 # Пользователи
 
-- konstantin - 1111
-- morevna - 2222
-- nikolai - 1000
+- morevna - 1111
 - anim - 1001
-- nastya - 1002
-- vocal - 1003
 
-useradd -m -k /etc/skel/ -s /bin/bash -u 1111 konstantin
-passwd konstantin
-useradd -m -k /etc/skel/ -s /bin/bash -u 2222 morevna
+useradd -m -k /etc/skel/ -s /bin/bash -u 1111 morevna
 passwd morevna
-useradd -m -k /etc/skel/ -s /bin/bash -u 1000 nikolai
-passwd nikolai
 useradd -m -k /etc/skel/ -s /bin/bash -u 1001 anim
 passwd anim
-useradd -m -k /etc/skel/ -s /bin/bash -u 1002 nastya
-passwd nastya
-useradd -m -k /etc/skel/ -s /bin/bash -u 1003 vocal
-passwd vocal
-useradd -m -k /etc/skel/ -s /bin/bash -u 1004 template
-passwd template
 
 # Скопировать папку /tools
 - sudo bash /home/data/sync/tools/mount_dirs.sh
