@@ -154,6 +154,11 @@ apt-get install linux-headers-$(uname -r) build-essential autoconf pkg-config ma
 apt-get install git-lfs
 https://git-lfs.github.com/
 
+#nextcloud
+sudo add-apt-repository ppa:nextcloud-devs/client
+sudo apt-get update
+sudo apt install nextcloud-client
+
 #syncthing
 curl -s https://syncthing.net/release-key.txt | sudo apt-key add -
 echo "deb https://apt.syncthing.net/ syncthing stable" | sudo tee /etc/apt/sources.list.d/syncthing.list
